@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<!-- saved from url=(0037)http://127.0.0.1:5500/Untitled-1.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<title>Colored Periodic Table</title>
+<style>
+body{
+  font-family: Arial, sans-serif;
+  background:#f4f4f4;
+}
+h1{text-align:center;}
+.table{
+  display:grid;
+  grid-template-columns: repeat(18, 60px);
+  gap:5px;
+  justify-content:center;
+}
+.element{
+  border:1px solid #333;
+  height:60px;
+  text-align:center;
+  font-size:11px;
+}
+.atomic{font-size:10px;text-align:left;padding-left:3px;}
+.symbol{font-size:18px;font-weight:bold;}
+.name{font-size:9px;}
+.empty{visibility:hidden;}
+
+/* Colors */
+.alkali{background:#ff9999;}
+.alkaline{background:#ffcc99;}
+.transition{background:#ffff99;}
+.post{background:#ccffcc;}
+.metalloid{background:#99ffcc;}
+.nonmetal{background:#99ccff;}
+.halogen{background:#cc99ff;}
+.noble{background:#ffb3e6;}
+.lanthanide{background:#d9b3ff;}
+.actinide{background:#b3d9ff;}
+</style>
+</head>
+<body>
+<h1>Periodic Table (All 118 Elements)</h1>
+<div class="table">
+
+<!-- Period 1 -->
+<div class="element nonmetal"><div class="atomic">1</div><div class="symbol">H</div><div class="name">Hydrogen</div></div>
+<div class="empty"></div><div class="empty"></div><div class="empty"></div><div class="empty"></div><div class="empty"></div><div class="empty"></div><div class="empty"></div><div class="empty"></div><div class="empty"></div><div class="empty"></div><div class="empty"></div><div class="empty"></div><div class="empty"></div><div class="empty"></div><div class="empty"></div><div class="empty"></div>
+<div class="element noble"><div class="atomic">2</div><div class="symbol">He</div><div class="name">Helium</div></div>
+
+<!-- Period 2 -->
+<div class="element alkali"><div class="atomic">3</div><div class="symbol">Li</div><div class="name">Lithium</div></div>
+<div class="element alkaline"><div class="atomic">4</div><div class="symbol">Be</div><div class="name">Beryllium</div></div>
+<div class="empty"></div><div class="empty"></div><div class="empty"></div><div class="empty"></div><div class="empty"></div><div class="empty"></div>
+<div class="element metalloid"><div class="atomic">5</div><div class="symbol">B</div><div class="name">Boron</div></div>
+<div class="element nonmetal"><div class="atomic">6</div><div class="symbol">C</div><div class="name">Carbon</div></div>
+<div class="element nonmetal"><div class="atomic">7</div><div class="symbol">N</div><div class="name">Nitrogen</div></div>
+<div class="element nonmetal"><div class="atomic">8</div><div class="symbol">O</div><div class="name">Oxygen</div></div>
+<div class="element halogen"><div class="atomic">9</div><div class="symbol">F</div><div class="name">Fluorine</div></div>
+<div class="element noble"><div class="atomic">10</div><div class="symbol">Ne</div><div class="name">Neon</div></div>
+
+<!-- Period 3 -->
+<div class="element alkali"><div class="atomic">11</div><div class="symbol">Na</div><div class="name">Sodium</div></div>
+<div class="element alkaline"><div class="atomic">12</div><div class="symbol">Mg</div><div class="name">Magnesium</div></div>
+<div class="empty"></div><div class="empty"></div><div class="empty"></div><div class="empty"></div><div class="empty"></div><div class="empty"></div>
+<div class="element post"><div class="atomic">13</div><div class="symbol">Al</div><div class="name">Aluminium</div></div>
+<div class="element metalloid"><div class="atomic">14</div><div class="symbol">Si</div><div class="name">Silicon</div></div>
+<div class="element nonmetal"><div class="atomic">15</div><div class="symbol">P</div><div class="name">Phosphorus</div></div>
+<div class="element nonmetal"><div class="atomic">16</div><div class="symbol">S</div><div class="name">Sulfur</div></div>
+<div class="element halogen"><div class="atomic">17</div><div class="symbol">Cl</div><div class="name">Chlorine</div></div>
+<div class="element noble"><div class="atomic">18</div><div class="symbol">Ar</div><div class="name">Argon</div></div>
+
+<!-- Period 4 (Transition metals included) -->
+<div class="element alkali">K</div>
+<div class="element alkaline">Ca</div>
+<div class="element transition">Sc</div><div class="element transition">Ti</div><div class="element transition">V</div><div class="element transition">Cr</div><div class="element transition">Mn</div><div class="element transition">Fe</div><div class="element transition">Co</div><div class="element transition">Ni</div><div class="element transition">Cu</div><div class="element transition">Zn</div>
+<div class="element post">Ga</div><div class="element metalloid">Ge</div><div class="element metalloid">As</div><div class="element nonmetal">Se</div><div class="element halogen">Br</div><div class="element noble">Kr</div>
+
+<!-- Period 5 -->
+<div class="element alkali">Rb</div><div class="element alkaline">Sr</div>
+<div class="element transition">Y</div><div class="element transition">Zr</div><div class="element transition">Nb</div><div class="element transition">Mo</div><div class="element transition">Tc</div><div class="element transition">Ru</div><div class="element transition">Rh</div><div class="element transition">Pd</div><div class="element transition">Ag</div><div class="element transition">Cd</div>
+<div class="element post">In</div><div class="element post">Sn</div><div class="element metalloid">Sb</div><div class="element metalloid">Te</div><div class="element halogen">I</div><div class="element noble">Xe</div>
+
+<!-- Period 6 -->
+<div class="element alkali">Cs</div><div class="element alkaline">Ba</div>
+<div class="element lanthanide">La*</div>
+<div class="element transition">Hf</div><div class="element transition">Ta</div><div class="element transition">W</div><div class="element transition">Re</div><div class="element transition">Os</div><div class="element transition">Ir</div><div class="element transition">Pt</div><div class="element transition">Au</div><div class="element transition">Hg</div>
+<div class="element post">Tl</div><div class="element post">Pb</div><div class="element post">Bi</div><div class="element post">Po</div><div class="element halogen">At</div><div class="element noble">Rn</div>
+
+<!-- Period 7 -->
+<div class="element alkali">Fr</div><div class="element alkaline">Ra</div>
+<div class="element actinide">Ac*</div>
+<div class="element transition">Rf</div><div class="element transition">Db</div><div class="element transition">Sg</div><div class="element transition">Bh</div><div class="element transition">Hs</div><div class="element transition">Mt</div><div class="element transition">Ds</div><div class="element transition">Rg</div><div class="element transition">Cn</div>
+<div class="element post">Nh</div><div class="element post">Fl</div><div class="element post">Mc</div><div class="element post">Lv</div><div class="element halogen">Ts</div><div class="element noble">Og</div>
+
+</div>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+</body></html>
